@@ -3,7 +3,6 @@
 [![Python](https://img.shields.io/badge/Python-3.7%2B-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-> 同济大学《机器人避障寻径》课程实验项目
 
 ## 📖 项目简介
 
